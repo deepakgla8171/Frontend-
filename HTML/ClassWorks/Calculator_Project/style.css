@@ -1,0 +1,34 @@
+body{
+  margin: 20px auto 0px;
+  align-items: center;
+  text-align: center;
+   border-radius: 10px;
+  width: 350px;
+  height: 450px;
+  border: 1px solid black;
+ 
+}
+/* .main{
+   background-color: rgb(208, 228, 228);
+} */
+
+input{
+  border: 1px solid rgb(166, 150, 121);
+  border-radius: 5px;
+  margin-top: 10px;
+  width: 203px;
+  height: 35px;
+}
+button{
+  margin-top: 7px;
+  width: 48px;
+  height: 35px;
+   border: 1px  solid rgb(209, 209, 175);
+  border-radius: 10px;
+}
+.yellow{
+  background-color: yellow;
+}
+.white{
+  background-color: white;
+}

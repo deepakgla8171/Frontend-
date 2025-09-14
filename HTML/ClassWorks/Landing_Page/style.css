@@ -1,0 +1,73 @@
+.logo{
+ 
+ 
+}
+.navbar{
+  display: flex;
+   justify-content: space-between;
+  align-items: center;
+   padding: 20px;
+  background-color: #1a1a1a;
+  color: white; 
+}
+
+li{
+  list-style: none;
+}
+a{
+  text-decoration: none;
+}
+.hero{
+  background-image: url('https://tse2.mm.bing.net/th/id/OIP.Mie0TcZRusAp_nXA03pOMgHaEL?pid=Api&P=0&h=180');
+   background-size: cover;
+   background-position: center;
+   height: 90vh;
+   display: flex; 
+   flex-direction: column; 
+   justify-content: center;
+   align-items: center; 
+   text-align: center;
+   color: white;
+   font-size: 2rem;
+}
+.btn{
+  background: #ff6600;
+  padding: 12px 24px;
+  border-radius: 5px;
+  transition: 0.3s;
+
+}
+.service-card{
+  display: flex;
+  gap: 20px;
+}
+.card{
+  flex: 1;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  background: white;
+}
+.card_img{
+  width: 60px; 
+  margin-bottom: 10px; 
+}
+.card:hover {
+   transform: translateY(-5px); transition: 0.3s; 
+  }
+  #about{
+    display: flex;
+  }
+.about-container { 
+    display: flex;
+    gap: 30px; 
+    align-items: center; 
+}
+.about-container img { 
+  width: 50%;
+  border-radius: 10px; 
+}
+.about-text { 
+  flex: 1; 
+  font-size: 1.1rem;
+  line-height: 1.6; }
